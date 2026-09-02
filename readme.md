@@ -57,7 +57,7 @@ Este proyecto utiliza variables de entorno para gestionar datos sensibles (como 
 
 1. Cloná el repositorio:
 ```bash
-   git clone https://github.com/luccamaidana/orden-retiro-django
+   git clone https://github.com/luccamaidana/confirmacion-transaccional-despacho-django
    cd orden-retiro-django
 ```
 
